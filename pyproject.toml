@@ -3,7 +3,7 @@ name="eca-director-pytest-124"
 version="2026.05.14"
 dependencies=[
     "numpy",
-    "pytest==8.3.5",
+    "pytest==9.0.3",
     "pytest-json-report==1.5.0",
     "pytest-xdist==3.6.1",
     "requests==2.33.0",
